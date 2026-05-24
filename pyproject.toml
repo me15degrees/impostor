@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "impostor-game-maria"
-version = "0.1.1"
+version = "0.1.2"
 description = "Um jogo de terminal simples para encontrar o impostor"
 readme = "README.md"
 authors = [
