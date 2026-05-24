@@ -4,11 +4,11 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "impostor-game-maria"
-version = "0.1.0"
+version = "0.1.1"
 description = "Um jogo de terminal simples para encontrar o impostor"
 readme = "README.md"
 authors = [
-    { name = "Seu Nome", email = "seu.email@exemplo.com" }
+    { name = "Maria Eduarda", email = "maria.andrade23@ufu.br" }
 ]
 classifiers = [
     "Programming Language :: Python :: 3",

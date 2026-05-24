@@ -4,7 +4,6 @@ import sys
 from importlib import resources
 
 def load_and_filter_words():
-    """Lê o arquivo de palavras usando o pacote instalado."""
     forbidden_starts = ("z", "x", "y", "k", "w")
     
     try:
@@ -12,7 +11,8 @@ def load_and_filter_words():
             valid_words = [
                 word for line in file 
                 if (word := line.strip())          
-                and "-" not in word                              
+                and "-" not in word                
+                and len(word) <= 8                 
                 and not word.lower().startswith(forbidden_starts) 
             ]
         
@@ -28,6 +28,12 @@ def clear_screen():
     os.system('cls' if os.name == 'nt' else 'clear')
 
 def main():
+
+    if sys.platform == "win32":
+        import ctypes
+        ctypes.windll.kernel32.SetConsoleOutputCP(65001)
+
+
     user_input = input("Digite os dados dos jogadores: ")
     elements = user_input.split()
 
