@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61.0.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "impostor-game-maria"
+version = "0.1.0"
+description = "Um jogo de terminal simples para encontrar o impostor"
+readme = "README.md"
+authors = [
+    { name = "Seu Nome", email = "seu.email@exemplo.com" }
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+]
+requires-python = ">=3.9"
+
+# Inclui arquivos adicionais de texto dentro do pacote instalado
+[tool.setuptools.package-data]
+impostor = ["*.txt"]
+
+# Cria o atalho/comando para rodar no terminal direto
+[project.scripts]
+impostor-game = "impostor.game:main"

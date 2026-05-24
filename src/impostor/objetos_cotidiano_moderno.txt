@@ -1,0 +1,500 @@
+Smartphone
+Notebook
+Computador
+Tablet
+Carregador
+Roteador
+Modem
+Mouse
+Teclado
+Monitor
+Caixa de som
+Fone de ouvido
+Headset
+Microfone
+Webcam
+Pendrive
+HD externo
+Console
+Controle remoto
+Smartwatch
+Projetor
+Impressora
+Scanner
+Estabilizador
+Filtro de linha
+Cabo HDMI
+Cabo USB
+Adaptador
+Pilha
+Bateria
+Powerbank
+Calculadora
+Caneta
+Lápis
+Lapiseira
+Borracha
+Apontador
+Caderno
+Agenda
+Bloco de notas
+Grampeador
+Grampo
+Clips
+Fita adesiva
+Tesoura
+Régua
+Pasta
+Envelope
+Crachá
+Organizador
+Geladeira
+Freezer
+Fogão
+Forno
+Micro-ondas
+Liquidificador
+Batedeira
+Airfryer
+Cafeteira
+Sanduicheira
+Torradeira
+Mix
+Processador de alimentos
+Panela elétrica
+Chaleira elétrica
+Purificador de água
+Máquina de lavar louça
+Exaustor
+Coifa
+Prato
+Copo
+Taça
+Caneca
+Xícara
+Pires
+Garfo
+Faca
+Colher
+Concha
+Escumadeira
+Espátula
+Pegador
+Abridor de latas
+Abridor de garrafas
+Sacarrolhas
+Panela
+Frigideira
+Leiteira
+Assadeira
+Forma
+Pote
+Garrafa térmica
+Escorredor de pratos
+Escorredor de macarrão
+Tábua de corte
+Ralador
+Peneira
+Funil
+Amassador de alho
+Descascador
+Sofá
+Poltrona
+Almofada
+Tapete
+Cortina
+Televisão
+Hack
+Painel
+Prateleira
+Estante
+Mesa de centro
+Mesa de canto
+Abajur
+Luminária
+Lustre
+Quadro
+Porta-retrato
+Vaso
+Espelho
+Relógio de parede
+Cama
+Colchão
+Travesseiro
+Lençol
+Fronha
+Cobertor
+Edredom
+Manta
+Guarda-roupa
+Cômoda
+Mesa de cabeceira
+Cabide
+Penteadeira
+Puff
+Baú
+Persianas
+Ventilador
+Ar-condicionado
+Aquecedor
+Difusor de ambiente
+Vela aromática
+Despertador
+Cabideiro
+Sapateira
+Mesa de jantar
+Cadeira
+Banqueta
+Aparador
+Cristaleira
+Fruteira
+Toalha de banho
+Toalha de rosto
+Toalha de piso
+Saboneteira
+Porta-escova de dentes
+Escova de dentes
+Fio dental
+Secador de cabelo
+Prancha
+Barbeador elétrico
+Depilador
+Balança digital
+Cesto de roupa suja
+Banqueta de banheiro
+Cortina de box
+Tapete de borracha
+Rolo de papel higiênico
+Lixeira
+Escova sanitária
+Rodo de pia
+Máquina de lavar roupa
+Secadora de roupa
+Tanque
+Varal
+Pregador de roupa
+Tábua de passar
+Ferro de passar
+Vaporizador de roupas
+Vassoura
+Rodo
+Mop
+Balde
+Pá de lixo
+Aspirador de pó
+Aspirador robô
+Esponja de lavar louça
+Palha de aço
+Pano de prato
+Pano de chão
+Pano de microfibra
+Espanador
+Escova de limpeza
+Luva de borracha
+Borrifador
+Frasco de detergente
+Caixa de sabão em pó
+Vidro de amaciante
+Tubo de desinfetante
+Lata de aerossol
+Sabão em barra
+Camiseta
+Camisa
+Blusa
+Calça jeans
+Bermuda
+Shorts
+Saia
+Vestido
+Casaco
+Jaqueta
+Moletom
+Suéter
+Terno
+Gravata
+Meia
+Cueca
+Calcinha
+Sutiã
+Pijama
+Roupão
+Tênis
+Sapato
+Sandália
+Chinelo
+Bota
+Salto alto
+Relógio de pulso
+Óculos de grau
+Óculos de sol
+Anel
+Aliança
+Brinco
+Colar
+Pulseira
+Tornozeleira
+Cinto
+Carteira
+Bolsa
+Mochila
+Mala de viagem
+Guarda-chuva
+Capa de chuva
+Boné
+Chapéu
+Touca
+Cachecol
+Luva
+Nécessaire
+Perfume
+Desodorante
+Xampu
+Condicionador
+Creme de cabelo
+Gel capilar
+Sabonete
+Hidratante corporal
+Protetor solar
+Repelente
+Pasta de dente
+Enxaguante bucal
+Algodão
+Cotonete
+Lenço de papel
+Lenço umedecido
+Cortador de unha
+Lixa de unha
+Pinça
+Batom
+Rímel
+Base
+Corretivo
+Blush
+Sombra
+Delineador
+Pincel de maquiagem
+Espelho de bolso
+Absorvente
+Termômetro
+Medidor de pressão
+Caixa de remédios
+Cartela de comprimidos
+Frasco de xarope
+Pomada
+Curativo
+Gaze
+Esparadrapo
+Álcool em gel
+Máscara de proteção
+Óleo essencial
+Suplemento vitamínico
+Conta-gotas
+Seringa
+Inalador
+Colírio
+Antisséptico
+Preservativo
+Palito de dentes
+Pente
+Escova de cabelo
+Grampo de cabelo
+Martelo
+Chave de fenda
+Chave Phillips
+Alicate
+Chave inglesa
+Chave Allen
+Furadeira
+Parafusadeira
+Broca
+Parafuso
+Prego
+Bucha de parede
+Trena
+Nível
+Estilete
+Fita isolante
+Fita veda-rosca
+Cola instantânea
+Lanterna
+Extensão elétrica
+Benjamim
+Fusível
+Escada dobrável
+Caixa de ferramentas
+Óleo lubrificante
+Cadeado
+Chave
+Chaveiro
+Controle do portão
+Carro
+Moto
+Bicicleta
+Capacete
+Macaco hidráulico
+Triângulo de sinalização
+Extintor de incêndio
+Calibrador de pneus
+Aspirador automotivo
+Chave de roda
+Pneu
+Bateria automotiva
+Óleo de motor
+Fluido de freio
+Palheta do limpador
+Tag de pedágio
+Suporte de celular para carro
+Cadeirinha de bebê
+Capa de carro
+Corrente de bicicleta
+Cadeado de bicicleta
+Livro
+Revista
+Kindle
+Baralho
+Tabuleiro de xadrez
+Jogo de tabuleiro
+Cubo mágico
+Quebra-cabeça
+Bola de futebol
+Bola de basquete
+Bola de vôlei
+Raquete de tênis
+Peteca
+Tapete de yoga
+Haltere
+Elástico de treino
+Corda de pular
+Skate
+Patins
+Prancha de surfe
+Óculos de natação
+Touca de natação
+Barraca de acampamento
+Saco de dormir
+Isolante térmico
+Caixa térmica
+Cadeira de praia
+Guarda-sol
+Esteira de praia
+Boia
+Violão
+Guitarra
+Teclado musical
+Caixa acústica
+Palheta
+Baqueta
+Microfone de lapela
+Ring light
+Tripé
+Câmera fotográfica
+Lente fotográfica
+Filmadora
+Binóculo
+Drone
+Óculos de realidade virtual
+Caixa de som Bluetooth
+Pula-pula
+Piscina inflável
+Churrasqueira
+Espeto de churrasco
+Carteira de identidade
+CPF
+Carteira de motorista
+Passaporte
+Cartão de crédito
+Cartão de débito
+Cartão de transporte
+Cartão do plano de saúde
+Cédula
+Moeda
+Talão de cheques
+Recibo
+Nota fiscal
+Ingresso
+Passagem aérea
+Crachá de identificação
+Chave de casa
+Chave do carro
+Token de segurança
+Isqueiro
+Fósforo
+Maço de cigarros
+Cigarro eletrônico
+Chiclete
+Bala
+Álcool em gel de bolso
+Espelho de bolsa
+Batom cacau
+Lenço de bolso
+Colírio lubrificante
+Sacola retornável
+Sacola plástica
+Carrinho de feira
+Rodinho de pia
+Tapete capacho
+Quadro de avisos
+Ímã de geladeira
+Purificador de ar
+Repelente elétrico de tomada
+Extensão de tomada
+Lâmpada LED
+Lâmpada inteligente
+Sensor de presença
+Câmera de segurança
+Fechadura eletrônica
+Interfone
+Campainha sem fio
+Assistente virtual
+Aquecedor de caneca USB
+Massageador elétrico
+Travesseiro de pescoço
+Máscara de dormir
+Protetor auricular
+Guarda-joias
+Cofre digital
+Organizador de cabos
+Película de celular
+Capinha de celular
+PopSocket
+Monopé
+Caneta touch
+Mousepad
+Descanso de pulso
+Suporte para notebook
+Maleta de notebook
+Triturador de papel
+Quadro branco
+Marcador de quadro branco
+Apagador
+Post-it
+Fita crepe
+Fita dupla face
+Plástico bolha
+Caixa de papelão
+Organizador de gavetas
+Pote hermético
+Filme plástico
+Papel alumínio
+Papel manteiga
+Saco de lixo
+Acendedor de fogão
+Cortador de pizza
+Timer de cozinha
+Balança de cozinha
+Termômetro culinário
+Moedor de pimenta
+Saleiro
+Paliteiro
+Porta-guardanapos
+Guardanapo de papel
+Toalha de mesa
+Jogo americano
+Descanso de panelas
+Descanso de copos
+Filtro de café
+Suporte de filtro de café
+Cápsula de café
+Porta-cápsulas
+Mixer de leite
+Canudo ecológico
